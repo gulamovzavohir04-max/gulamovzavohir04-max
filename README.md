@@ -22,26 +22,22 @@ Hi 👋 I'm Javohir Gulyamov
 
 🚀 Projects
 
-🎬 Movie Recommendation API
-
+🎬 Movie Recommendation API  
 Machine learning API recommending movies using cosine similarity.
 
-🛒 E-commerce API
+🛒 E-commerce API  
+Full backend for an online store with authentication, cart and order system.
 
-Full backend for online store with authentication, cart and orders.
-
-📄 AI Resume Analyzer
-
-AI system that analyzes resumes and extracts skills.
+📄 AI Resume Analyzer  
+AI system that analyzes resumes and extracts candidate skills.
 
 ---
 
 📊 GitHub Stats
 
-"Stats" (https://github-readme-stats.vercel.app/api?username=gulamovzavohir04-max&show_icons=true&theme=dark)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=gulamovzavohir04-max&show_icons=true&theme=dark)
 
-"Top Langs" (https://github-readme-stats.vercel.app/api/top-langs/?username=gulamovzavohir04-max&layout=compact&theme=dark)
-
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=gulamovzavohir04-max&layout=compact&theme=dark)
 ---
 
 📫 Contact
