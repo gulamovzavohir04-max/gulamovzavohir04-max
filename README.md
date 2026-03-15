@@ -41,5 +41,5 @@ AI system that analyzes resumes and extracts candidate skills.
 ---
 
 📫 Contact
-Number: 977(56)747-49-20
+Number: 971(56)747-49-20
 Email: gulamovzavohir04@gmail.com
